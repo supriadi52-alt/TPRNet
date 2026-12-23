@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "TPRNet"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/supriadi52-alt/TPRNet"
+authors:
+  - family-names: Supriadi
+  - family-names: Kurniawan
+    given-names: Yogiek Indra
+  - family-names: Ajhari
+    given-names: Abdul Azzam
+  - family-names: Hunafa
+    given-names: Muhammad Hannan
+  - family-names: Pratama
+    given-names: Mahardhika
+  - family-names: Jatmiko
+    given-names: Wisnu
+    orcid: "https://orcid.org/0000-0002-0530-7955"
+preferred-citation:
+  type: article
+  title: "TPRNet: A Trait-Preserving Riemannian Network with Adaptive Classifier Capacity for Subject-Level EEG Depression Detection"
+  authors:
+    - family-names: Supriadi
+    - family-names: Kurniawan
+      given-names: Yogiek Indra
+    - family-names: Ajhari
+      given-names: Abdul Azzam
+    - family-names: Hunafa
+      given-names: Muhammad Hannan
+    - family-names: Pratama
+      given-names: Mahardhika
+    - family-names: Jatmiko
+      given-names: Wisnu
+      orcid: "https://orcid.org/0000-0002-0530-7955"
+  journal: "Under review"
+  year: 2026

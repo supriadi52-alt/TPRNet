@@ -1,0 +1,9 @@
+# Copy to config.yaml and set the paths. Relative paths are resolved from this file's folder.
+data:
+  TDBRAIN: /data/TDBRAIN/derivatives          # BIDS-like folder with sub-*/ses-1/eeg/*_task-restEC_eeg.csv and restEO
+  TDBRAIN_participants: /data/TDBRAIN/TDBRAIN_participants_V3.1.xlsx
+  HUSM: /data/HUSM                            # EDF files (H S1 EC.edf, MDD S1 EO.edf, ...); only signals and channel labels are read
+output: outputs                               # every step writes into a numbered subfolder here
+device: auto                                  # auto | cpu | cuda
+n_jobs: -1                                    # parallel workers for step 1
+quick: false                                  # true: one model seed, 4 epochs (pipeline check only, not the reported numbers)
